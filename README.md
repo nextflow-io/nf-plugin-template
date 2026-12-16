@@ -80,7 +80,7 @@ Follow these steps to publish the plugin to the Nextflow Registry:
 
 ## License
 
-Apache License 2.0. See the [`COPYING`](COPYING) file for details.
+Apache License 2.0. See the [`LICENSE`](LICENSE) file for details.
 
 Note: The above license is given for guidance only; however the Nextflow Registry
 requires the plugin to include an OSS (open source software) license.
